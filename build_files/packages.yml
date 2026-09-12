@@ -2,6 +2,7 @@
 
 # System core packages
 - bash-color-prompt
+- binutils
 - container-tools
 - distrobox
 - firewalld
@@ -20,10 +21,12 @@
 - default-fonts-core
 - flatpak
 - pipewire
+- pipewire-alsa
 - pipewire-pulseaudio
 - plymouth
 - plymouth-system-theme
 - rsync
+- symlinks
 
 # SMB support
 - cifs-utils
@@ -34,10 +37,15 @@
 
 # Trimmed KDE Plasma
 - ark
+- bluedevil
 - breeze-gtk-gtk3
+- colord-kde
+- dbus-daemon
+- dbus-x11
 - dolphin
 - filelight
 - flatpak-kcm
+- hidapi
 - kate
 - kate-plugins
 - kcm-plasmalogin
@@ -46,6 +54,7 @@
 - kde-settings-plasmalogin
 - kdegraphics-thumbnailers
 - kdialog
+- kdnssd
 - kf6-baloo-file
 - kfind
 - kio-admin
@@ -53,6 +62,7 @@
 - konsole
 - kscreen
 - ksshaskpass
+- lm_sensors
 - pam-kwallet
 - plasma-desktop
 - plasma-discover
@@ -64,6 +74,7 @@
 - plasma-pa
 - qt6-qtimageformats
 - spectacle
+- wayland-utils
 
 # Extra command-line utilities and tools
 - bc
