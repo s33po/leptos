@@ -20,6 +20,7 @@
 - mesa-vulkan-drivers
 - default-fonts-core
 - flatpak
+- flatpak-selinux
 - pipewire
 - pipewire-alsa
 - pipewire-pulseaudio
@@ -81,20 +82,22 @@
 - btop
 - fastfetch
 - fzf
-- gum
 - just
 - lshw
 - lsof
 - make
 - nvtop
 - podman-compose
+- podman-tui
 - ripgrep
+- stow
 - time
 - tmux
 - tree
 - vim-enhanced
 - vim-common
 - wget
+- wl-clipboard
 
 # Support for gaming devices
 - steam-devices
